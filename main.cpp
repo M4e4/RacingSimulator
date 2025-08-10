@@ -116,6 +116,8 @@ int main()
 				}
 			}
 
+			std::cout << "Race results: \n";
+
 			for (int i{}; i < track.getSize(); ++i)
 			{
 				std::cout << (i + 1) << ". " << track.getList()[i]->getName() << ". Time: " << track.getList()[i]->run() << std::endl;
@@ -123,7 +125,7 @@ int main()
 
 			break;
 		}
-
+		
 		std::cout << std::endl <<
 			"1. Repeat\n"
 			"2. Exit\n"
