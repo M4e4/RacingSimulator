@@ -1,0 +1,15 @@
+add_library(libRacing SHARED Racing.cpp)
+
+target_include_directories(libRacing PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
+#target_include_directories(libRacing PUBLIC ${CMAKE_SOURCE_DIR}/lib1)
+#target_include_directories(libRacing PUBLIC ${CMAKE_SOURCE_DIR}/lib2)
+#target_include_directories(libRacing PUBLIC ${CMAKE_SOURCE_DIR}/lib3)
+#target_include_directories(libRacing PUBLIC ${CMAKE_SOURCE_DIR}/lib4)
+#target_include_directories(libRacing PUBLIC ${CMAKE_SOURCE_DIR}/lib5)
+#target_include_directories(libRacing PUBLIC ${CMAKE_SOURCE_DIR}/lib6)
+#target_include_directories(libRacing PUBLIC ${CMAKE_SOURCE_DIR}/lib7)
+#target_include_directories(libRacing PUBLIC ${CMAKE_SOURCE_DIR}/libAir)
+#target_include_directories(libRacing PUBLIC ${CMAKE_SOURCE_DIR}/libLand)
+#target_include_directories(libRacing PUBLIC ${CMAKE_SOURCE_DIR}/libVehicle)
+
+target_link_libraries(libRacing lib1 lib2 lib3 lib4 lib5 lib6 lib7)
